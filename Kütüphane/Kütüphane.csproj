@@ -1,0 +1,382 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{1A26B982-4B00-485E-A825-F87B26F1052B}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Kütüphane</RootNamespace>
+    <AssemblyName>Kütüphane</AssemblyName>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>Kütüphane.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmAna.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAna.Designer.cs">
+      <DependentUpon>frmAna.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmBarkodsuzKitapEkle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmBarkodsuzKitapEkle.Designer.cs">
+      <DependentUpon>frmBarkodsuzKitapEkle.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmBarkodsuzKitaplar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmBarkodsuzKitaplar.Designer.cs">
+      <DependentUpon>frmBarkodsuzKitaplar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmBKCikis.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmBKCikis.Designer.cs">
+      <DependentUpon>frmBKCikis.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmBKGiriş.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmBKGiriş.Designer.cs">
+      <DependentUpon>frmBKGiriş.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmGiriş.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGiriş.Designer.cs">
+      <DependentUpon>frmGiriş.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmHakkında.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmHakkında.Designer.cs">
+      <DependentUpon>frmHakkında.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmKitapKaydet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmKitapKaydet.Designer.cs">
+      <DependentUpon>frmKitapKaydet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmKitaplar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmKitaplar.Designer.cs">
+      <DependentUpon>frmKitaplar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmKullanıcıŞifresiDeğiştir.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmKullanıcıŞifresiDeğiştir.Designer.cs">
+      <DependentUpon>frmKullanıcıŞifresiDeğiştir.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmSeneSonu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSeneSonu.Designer.cs">
+      <DependentUpon>frmSeneSonu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmYeniKullanıcıAta.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmYeniKullanıcıAta.Designer.cs">
+      <DependentUpon>frmYeniKullanıcıAta.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmYöneticiŞifresiDeğiştir.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmYöneticiŞifresiDeğiştir.Designer.cs">
+      <DependentUpon>frmYöneticiŞifresiDeğiştir.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmÇıkış.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmÇıkış.Designer.cs">
+      <DependentUpon>frmÇıkış.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmÖğrenciler.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmÖğrenciler.Designer.cs">
+      <DependentUpon>frmÖğrenciler.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAna.resx">
+      <DependentUpon>frmAna.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmBarkodsuzKitapEkle.resx">
+      <DependentUpon>frmBarkodsuzKitapEkle.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmBarkodsuzKitaplar.resx">
+      <DependentUpon>frmBarkodsuzKitaplar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmBKCikis.resx">
+      <DependentUpon>frmBKCikis.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmBKGiriş.resx">
+      <DependentUpon>frmBKGiriş.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGiriş.resx">
+      <DependentUpon>frmGiriş.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmHakkında.resx">
+      <DependentUpon>frmHakkında.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmKitapKaydet.resx">
+      <DependentUpon>frmKitapKaydet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmKitaplar.resx">
+      <DependentUpon>frmKitaplar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmKullanıcıŞifresiDeğiştir.resx">
+      <DependentUpon>frmKullanıcıŞifresiDeğiştir.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSeneSonu.resx">
+      <DependentUpon>frmSeneSonu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmYeniKullanıcıAta.resx">
+      <DependentUpon>frmYeniKullanıcıAta.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmYöneticiŞifresiDeğiştir.resx">
+      <DependentUpon>frmYöneticiŞifresiDeğiştir.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmÇıkış.resx">
+      <DependentUpon>frmÇıkış.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmÖğrenciler.resx">
+      <DependentUpon>frmÖğrenciler.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ArkaPlan.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Double-J-Design-Ravenna-3d-Lock.128.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Earth-Stop-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Kapat.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Büyüteç_18x18.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Ecommerce-Barcode-Scanner-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Büyüteç_28x28.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Earth-Stop-icon1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SolukAdd.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Save.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SolukSave.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Edit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SolukEdit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Delete.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SolukDelete.fw.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Save40x40.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SolukSave40x40.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Add40x40.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SolukAdd40x40.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Edit37x40.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SolukEdit37x40.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Delete40x40.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SolukDelete40x40.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Add30x30.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SolukAdd30x30.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Save30x30.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SolukSave30x30.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Delete30x30.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SolukDelete30x30.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Save22x22.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Edit30x30.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SolukEdit30x30.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\KitapEkle.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ÖğrenciEkle.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Çıkış.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\YöneticiŞifresi.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\KullanıcıŞifresi24x24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\KullanıcıEkle.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Ayarlar.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Ayarlar1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Hakkında.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\KullanıcılarKilit.fw.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Books-2-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Mitat Altınışık.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Mitat.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Kütüphane.ico" />
+    <None Include="Resources\Barkodsuz.png" />
+    <None Include="Resources\Cerceve3.png" />
+    <None Include="Resources\Cerceve2.fw.png" />
+    <None Include="Resources\Kapat3.png" />
+    <None Include="Resources\Kapat2.png" />
+    <None Include="Resources\imagesBeyaz.png" />
+    <None Include="Resources\Yazıcı.png" />
+    <None Include="Resources\Cerceve.png" />
+    <None Include="Resources\Books-2-icon1.png" />
+    <None Include="Resources\images.png" />
+    <None Include="Resources\AşağıOk2.png" />
+    <None Include="Resources\AşağıOk.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
